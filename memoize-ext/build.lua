@@ -1,5 +1,5 @@
 --------------------------------------------------------------------------------
--- $Id: build.lua 12283 2026-12-20 07:14:27Z cfrees $
+-- $Id: build.lua 12285 2026-12-20 07:32:05Z cfrees $
 -- Build configuration for memoize-ext
 --------------------------------------------------------------------------------
 maindir = maindir or ".."
@@ -54,7 +54,7 @@ uploadconfig = {
 	bugtracker = "https://codeberg.org/cfr/ltx-logic/issues",
 	repository = {"https://codeberg.org/cfr/ltx-logic", "https://github.com/cfr42/ltx-logic"},
   topic = {"compilation", "cond-comp", "ext-code", "graphics", "pgf-tikz", "tagged-pdf"},
-  note = "Updated topics. Aplogies for the versioning. I should not have tried to use the expl3 method for this package rather than svn-prov. If I don't touch all the files, the dates will be different in the files and documentation. Bumping the version ensures I touch them all and avoids complications with subversion and git tags. (Well, subversion is easy to change, but git does not much like it. So this is really v0.4, but it's easier to make it v0.4.2.",
+  -- note = "Updated topics. Aplogies for the versioning. I should not have tried to use the expl3 method for this package rather than svn-prov. If I don't touch all the files, the dates will be different in the files and documentation. Bumping the version ensures I touch them all and avoids complications with subversion and git tags. (Well, subversion is easy to change, but git does not much like it. So this is really v0.4, but it's easier to make it v0.4.2.",
 }
 --------------------------------------------------------------------------------
 date = "2024-2026"
