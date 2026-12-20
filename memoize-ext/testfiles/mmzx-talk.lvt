@@ -31,7 +31,7 @@
   uncompress,
 }
 \RequirePackage{svn-prov}
-\ProvidesFileSVN{$Id: mmzx-talk.lvt 11727 2026-03-05 05:08:55Z cfrees $}[v0.0 \revinfo][\filebase: test]
+\ProvidesFileSVN{$Id: mmzx-talk.lvt 12282 2026-12-20 02:56:40Z cfrees $}[v0.0 \revinfo][\filebase: test]
 \input regression-test.tex\relax
 \documentclass{ltx-talk}
 \usepackage{memoize-ext-talk-debug}
@@ -80,7 +80,7 @@
       \end{tikzpicture}%
     \end{memoize}
   \end{frame}
-}{9E85275AE329D1B5D7FB18917841A082}{AEFF2CC68190653E36972708E91F0A94,9217518737811BC763FDBFDF005C790B,D4CA3760AC7711634E09B6B6234EC1CD,E4931205FA6638B787C6F8CCFB35C6B8}
+}{C1D711DE2F21AD617EA9B642E8DC63F3}{AEFF2CC68190653E36972708E91F0A94,9217518737811BC763FDBFDF005C790B,D4CA3760AC7711634E09B6B6234EC1CD,E4931205FA6638B787C6F8CCFB35C6B8}
 \OMIT
 \end{document}
 % vim: ts=2:sw=2:et:

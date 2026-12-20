@@ -22,18 +22,18 @@ mmzx-talk-tag.mmz:
 \mmzUsedCMemo {memos/projector-2BD0358797AFC1E1C567EB0F5A958026.memo}[nl]
 \mmzUsedExtern {memos/projector-2BD0358797AFC1E1C567EB0F5A958026-9217518737811BC763FDBFDF005C790B-1.pdf}[nl]
 \mmzUsedCCMemo {memos/projector-2BD0358797AFC1E1C567EB0F5A958026-9217518737811BC763FDBFDF005C790B.memo}[nl]
-\mmzUsedCMemo {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo}[nl]
-\mmzUsedExtern {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F-1.pdf}[nl]
-\mmzUsedCCMemo {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F.memo}[nl]
-\mmzUsedCMemo {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo}[nl]
-\mmzUsedExtern {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842-1.pdf}[nl]
-\mmzUsedCCMemo {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842.memo}[nl]
-\mmzUsedCMemo {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo}[nl]
-\mmzUsedExtern {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD-1.pdf}[nl]
-\mmzUsedCCMemo {memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo}[nl]
-\mmzUsedCMemo {memos/projector-376C4E0D9441C13C77AED37129895A22.memo}[nl]
-\mmzUsedExtern {memos/projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC-1.pdf}[nl]
-\mmzUsedCCMemo {memos/projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo}[nl]
+\mmzUsedCMemo {memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo}[nl]
+\mmzUsedExtern {memos/projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F-1.pdf}[nl]
+\mmzUsedCCMemo {memos/projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F.memo}[nl]
+\mmzUsedCMemo {memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo}[nl]
+\mmzUsedExtern {memos/projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842-1.pdf}[nl]
+\mmzUsedCCMemo {memos/projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842.memo}[nl]
+\mmzUsedCMemo {memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo}[nl]
+\mmzUsedExtern {memos/projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD-1.pdf}[nl]
+\mmzUsedCCMemo {memos/projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo}[nl]
+\mmzUsedCMemo {memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8.memo}[nl]
+\mmzUsedExtern {memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC-1.pdf}[nl]
+\mmzUsedCCMemo {memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo}[nl]
 \endinput[nl]
 -------- mmzx-talk-tag.mmz (end) -----------
 ============================================================
@@ -193,94 +193,94 @@ padding=(1in,1in,1in,1in),overlay=2,pauses=0,opacity=1[nl]
 ============================================================
 TEST 11: tikzpicture~2slides-pauses-alt-cmemo-ccmemo
 ============================================================
-memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo:
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo (start) ---------
-(memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo)
+memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo:
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo (start) ---------
+(memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo)
 \mmzMemo[nl]
 \global \mmzContextExtra {opacity=1}%[nl]
 \mmzxSetTalkOverlays {1}{1}\mmzxSetTalkOverlays {1}{4}%[nl]
 \mmzSource[nl]
 \begin {tikzpicture}[alt=abc def] \onslide <1>{ \node {abc}; } \onslide <3-4>{ \node {def}; } \end {tikzpicture}[nl]
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo (end) -----------
-memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F.memo:
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F.memo (start) ---------
-(memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F.memo)
-\mmzResource{projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F.pdf}%[nl]
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo (end) -----------
+memos/projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F.memo:
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F.memo (start) ---------
+(memos/projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F.memo)
+\mmzResource{projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F.pdf}%[nl]
 \mmzMemo[nl]
 \let \mmzxIncludeExternOrig \mmzIncludeExtern \let \mmzIncludeExtern \mmzxIncludeExtern \only <all:\mmzxTalkOverlays >{}\quitvmode \mmzIncludeExtern {0}\hbox {23.38959pt}{14.90341pt}{0.0pt}{72.26999pt}{72.26999pt}{72.26999pt}{72.26999pt}\setcounter {pauses}{1}\mmzStepPgfPictureId {1}%[nl]
 \mmzThisContext[nl]
 padding=(1in,1in,1in,1in),overlay=1,pauses=1,opacity=1[nl]
 \mmzEndMemo[nl]
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-DA4D7C081B295C1EA99F0D0084A95B1F.memo (end) -----------
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3-DA4D7C081B295C1EA99F0D0084A95B1F.memo (end) -----------
 ============================================================
 ============================================================
 TEST 12: tikzpicture~2slides-pauses-alt-cmemo-ccmemo
 ============================================================
-memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo:
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo (start) ---------
-(memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo)
+memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo:
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo (start) ---------
+(memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo)
 \mmzMemo[nl]
 \global \mmzContextExtra {opacity=1}%[nl]
 \mmzxSetTalkOverlays {1}{1}\mmzxSetTalkOverlays {1}{4}%[nl]
 \mmzSource[nl]
 \begin {tikzpicture}[alt=abc def] \onslide <1>{ \node {abc}; } \onslide <3-4>{ \node {def}; } \end {tikzpicture}[nl]
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo (end) -----------
-memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842.memo:
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842.memo (start) ---------
-(memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842.memo)
-\mmzResource{projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842.pdf}%[nl]
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo (end) -----------
+memos/projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842.memo:
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842.memo (start) ---------
+(memos/projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842.memo)
+\mmzResource{projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842.pdf}%[nl]
 \mmzMemo[nl]
 \let \mmzxIncludeExternOrig \mmzIncludeExtern \let \mmzIncludeExtern \mmzxIncludeExtern \only <all:\mmzxTalkOverlays >{}\quitvmode \mmzIncludeExtern {0}\hbox {23.38959pt}{14.90341pt}{0.0pt}{72.26999pt}{72.26999pt}{72.26999pt}{72.26999pt}\setcounter {pauses}{1}\mmzStepPgfPictureId {1}%[nl]
 \mmzThisContext[nl]
 padding=(1in,1in,1in,1in),overlay=2,pauses=1,opacity=1[nl]
 \mmzEndMemo[nl]
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-78A9C122F849D5AD59FF9D1E96A9D842.memo (end) -----------
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3-78A9C122F849D5AD59FF9D1E96A9D842.memo (end) -----------
 ============================================================
 ============================================================
 TEST 13: tikzpicture~2slides-pauses-alt-cmemo-ccmemo
 ============================================================
-memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo:
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo (start) ---------
-(memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo)
+memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo:
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo (start) ---------
+(memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo)
 \mmzMemo[nl]
 \global \mmzContextExtra {opacity=1}%[nl]
 \mmzxSetTalkOverlays {1}{1}\mmzxSetTalkOverlays {1}{4}%[nl]
 \mmzSource[nl]
 \begin {tikzpicture}[alt=abc def] \onslide <1>{ \node {abc}; } \onslide <3-4>{ \node {def}; } \end {tikzpicture}[nl]
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF.memo (end) -----------
-memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo:
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo (start) ---------
-(memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo)
-\mmzResource{projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.pdf}%[nl]
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3.memo (end) -----------
+memos/projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo:
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo (start) ---------
+(memos/projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo)
+\mmzResource{projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.pdf}%[nl]
 \mmzMemo[nl]
 \let \mmzxIncludeExternOrig \mmzIncludeExtern \let \mmzIncludeExtern \mmzxIncludeExtern \only <all:\mmzxTalkOverlays >{}\quitvmode \mmzIncludeExtern {0}\hbox {23.38959pt}{14.90341pt}{0.0pt}{72.26999pt}{72.26999pt}{72.26999pt}{72.26999pt}\setcounter {pauses}{1}\mmzStepPgfPictureId {1}%[nl]
 \mmzThisContext[nl]
 padding=(1in,1in,1in,1in),overlay=3,pauses=1,opacity=1[nl]
 \mmzEndMemo[nl]
--------- memos/projector-D90368024C0E909F4C8D1DFAD7F95ECF-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo (end) -----------
+-------- memos/projector-DBB8D967132C643E9C006B9AFA3628C3-A6C7E15CC4B8D6FB4B72A7E54CD66CBD.memo (end) -----------
 ============================================================
 ============================================================
 TEST 14: tikzpicture~2slides-pauses-alt-cmemo-ccmemo
 ============================================================
-memos/projector-376C4E0D9441C13C77AED37129895A22.memo:
--------- memos/projector-376C4E0D9441C13C77AED37129895A22.memo (start) ---------
-(memos/projector-376C4E0D9441C13C77AED37129895A22.memo)
+memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8.memo:
+-------- memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8.memo (start) ---------
+(memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8.memo)
 \mmzMemo[nl]
 \global \mmzContextExtra {opacity=1}%[nl]
 \mmzxSetTalkOverlays {1}{4}%[nl]
 \mmzSource[nl]
 \begin {tikzpicture}[alt=abc def] \onslide <1>{ \node {abc}; } \onslide <3-4>{ \node {def}; } \end {tikzpicture}[nl]
--------- memos/projector-376C4E0D9441C13C77AED37129895A22.memo (end) -----------
-memos/projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo:
--------- memos/projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo (start) ---------
-(memos/projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo)
-\mmzResource{projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC.pdf}%[nl]
+-------- memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8.memo (end) -----------
+memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo:
+-------- memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo (start) ---------
+(memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo)
+\mmzResource{projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC.pdf}%[nl]
 \mmzMemo[nl]
 \let \mmzxIncludeExternOrig \mmzIncludeExtern \let \mmzIncludeExtern \mmzxIncludeExtern \only <all:\mmzxTalkOverlays >{}\quitvmode \mmzxtagtoks ={abc def}\AssignSocketPlug {tagsupport/memoize/include/extern/before}{mmzx/alt}\AssignSocketPlug {tagsupport/memoize/include/extern/after}{mmzx/alt}\mmzIncludeExtern {0}\hbox {23.38959pt}{14.90341pt}{0.0pt}{72.26999pt}{72.26999pt}{72.26999pt}{72.26999pt}\setcounter {pauses}{1}\mmzStepPgfPictureId {1}%[nl]
 \mmzThisContext[nl]
 padding=(1in,1in,1in,1in),overlay=4,pauses=1,opacity=1[nl]
 \mmzEndMemo[nl]
--------- memos/projector-376C4E0D9441C13C77AED37129895A22-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo (end) -----------
+-------- memos/projector-C896A95C3DCF60A9D7C8C2B4A11092B8-BA0A7486D8FA913A9F64ADCBDBBBF2DC.memo (end) -----------
 ============================================================
 ============================================================
 TEST 15: Show PDF Tags
