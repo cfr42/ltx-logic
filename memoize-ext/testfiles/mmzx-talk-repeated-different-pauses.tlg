@@ -1,0 +1,74 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+mmzx-talk-repeated-different-pauses.mmz:
+-------- mmzx-talk-repeated-different-pauses.mmz (start) ---------
+(mmzx-talk-repeated-different-pauses.mmz)
+\mmzPrefix {memos/projector-}[nl]
+\mmzUsedCMemo {memos/projector-18CA455FEFBD80C6D608123DC49C17E6.memo}[nl]
+\mmzUsedExtern {memos/projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F-1.pdf}[nl]
+\mmzUsedCCMemo {memos/projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F.memo}[nl]
+\mmzUsedCMemo {memos/projector-7A7B4A8DDF79477056EF461554B07E94.memo}[nl]
+\mmzUsedExtern {memos/projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94-1.pdf}[nl]
+\mmzUsedCCMemo {memos/projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94.memo}[nl]
+\endinput[nl]
+-------- mmzx-talk-repeated-different-pauses.mmz (end) -----------
+============================================================
+TEST 1: tikzpicture-pauses-1-cmemo
+============================================================
+memos/projector-18CA455FEFBD80C6D608123DC49C17E6.memo:
+-------- memos/projector-18CA455FEFBD80C6D608123DC49C17E6.memo (start) ---------
+(memos/projector-18CA455FEFBD80C6D608123DC49C17E6.memo)
+\mmzMemo[nl]
+\global \mmzContextExtra {opacity=1}%[nl]
+\mmzxSetTalkOverlays {1}{1}%[nl]
+\mmzSource[nl]
+\begin {tikzpicture} \draw (0,0) circle (1cm); \end {tikzpicture}[nl]
+-------- memos/projector-18CA455FEFBD80C6D608123DC49C17E6.memo (end) -----------
+============================================================
+============================================================
+TEST 2: tikzpicture-pauses-1-ccmemo
+============================================================
+memos/projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F.memo:
+-------- memos/projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F.memo (start) ---------
+(memos/projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F.memo)
+\mmzResource{projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F.pdf}%[nl]
+\mmzMemo[nl]
+\let \mmzxIncludeExternOrig \mmzIncludeExtern \let \mmzIncludeExtern \mmzxIncludeExtern \only <all:\mmzxTalkOverlays >{}\quitvmode \mmzIncludeExtern {0}\hbox {57.30548pt}{57.30548pt}{0.0pt}{72.26999pt}{72.26999pt}{72.26999pt}{72.26999pt}\setcounter {pauses}{1}\mmzStepPgfPictureId {1}%[nl]
+\mmzThisContext[nl]
+padding=(1in,1in,1in,1in),overlay=1,pauses=1,opacity=1[nl]
+\mmzEndMemo[nl]
+-------- memos/projector-18CA455FEFBD80C6D608123DC49C17E6-DA4D7C081B295C1EA99F0D0084A95B1F.memo (end) -----------
+============================================================
+============================================================
+TEST 3: tikzpicture-pauses-0-cmemo
+============================================================
+memos/projector-7A7B4A8DDF79477056EF461554B07E94.memo:
+-------- memos/projector-7A7B4A8DDF79477056EF461554B07E94.memo (start) ---------
+(memos/projector-7A7B4A8DDF79477056EF461554B07E94.memo)
+\mmzMemo[nl]
+\global \mmzContextExtra {opacity=1}%[nl]
+\mmzxSetTalkOverlays {0}{1}%[nl]
+\mmzSource[nl]
+\begin {tikzpicture} \draw (0,0) circle (1cm); \end {tikzpicture}[nl]
+-------- memos/projector-7A7B4A8DDF79477056EF461554B07E94.memo (end) -----------
+============================================================
+============================================================
+TEST 4: tikzpicture-pauses-0-ccmemo
+============================================================
+memos/projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94.memo:
+-------- memos/projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94.memo (start) ---------
+(memos/projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94.memo)
+\mmzResource{projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94.pdf}%[nl]
+\mmzMemo[nl]
+\let \mmzxIncludeExternOrig \mmzIncludeExtern \let \mmzIncludeExtern \mmzxIncludeExtern \only <all:\mmzxTalkOverlays >{}\quitvmode \mmzIncludeExtern {0}\hbox {57.30548pt}{57.30548pt}{0.0pt}{72.26999pt}{72.26999pt}{72.26999pt}{72.26999pt}\setcounter {pauses}{0}\mmzStepPgfPictureId {1}%[nl]
+\mmzThisContext[nl]
+padding=(1in,1in,1in,1in),overlay=1,pauses=0,opacity=1[nl]
+\mmzEndMemo[nl]
+-------- memos/projector-7A7B4A8DDF79477056EF461554B07E94-AEFF2CC68190653E36972708E91F0A94.memo (end) -----------
+============================================================
+***************
+Compilation 1 of test file completed with exit status 0
+Compilation 2 of test file completed with exit status 0
+Compilation 3 of test file completed with exit status 0
+Compilation 4 of test file completed with exit status 0
+Compilation 5 of test file completed with exit status 0

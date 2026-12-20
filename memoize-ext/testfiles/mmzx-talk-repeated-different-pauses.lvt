@@ -1,0 +1,39 @@
+% Example modified from bug report at https://github.com/cfr42/ltx-logic/issues/14
+% Tracked at https://codeberg.org/cfr/ltx-logic/issues/6
+\DocumentMetadata{
+  lang        = en,
+}
+\RequirePackage{svn-prov}
+\input regression-test.tex\relax
+\documentclass{ltx-talk}
+
+\usepackage{memoize-ext-debug}
+\input{mmzx-support.cfg}
+\START
+\TESTMMZ
+\OMIT
+\mmzset{prefix=memos/,include context in ccmemo,trace,talk mode to prefix}
+\usepackage{tikz}
+\title{memoize-ext: talk w tagging repeated pic with different pauses}
+\begin{document}
+\TIMO
+\TESTMEMOIZATION*{tikzpicture-pauses-1}{%
+  \begin{frame}
+    \addtocounter{pauses}{1}
+    \mmznext{per overlay}
+    \begin{tikzpicture}
+      \draw (0,0) circle (1cm);
+    \end{tikzpicture}
+  \end{frame}
+}{projector-18CA455FEFBD80C6D608123DC49C17E6}{DA4D7C081B295C1EA99F0D0084A95B1F}
+
+\TESTMEMOIZATION*{tikzpicture-pauses-0}{%
+  \begin{frame}
+    \mmznext{per overlay}
+    \begin{tikzpicture}
+      \draw (0,0) circle (1cm);
+    \end{tikzpicture}
+  \end{frame}
+}{projector-7A7B4A8DDF79477056EF461554B07E94}{AEFF2CC68190653E36972708E91F0A94}
+\OMIT
+\end{document}
