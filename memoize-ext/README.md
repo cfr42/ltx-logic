@@ -1,4 +1,4 @@
-$Id: README.md 11982 2026-07-04 23:17:02Z cfrees $
+$Id: README.md 12283 2026-12-20 07:14:27Z cfrees $
 
 # memoize-ext
 
@@ -73,7 +73,7 @@ Bug reports, feature requests etc. should be filed at
 
 
 Clea F. Rees
-Version 0.4.3
-2026-06-25
+Version 0.4.4
+2026-12-20
 
 vim: et:tw=80:ts=2:
