@@ -28,7 +28,7 @@
 %
 % \iffalse
 %<*driver>
-\GetIdInfo $Id: memoize-ext-talk.dtx 11978 2026-06-25 01:01:43Z cfrees $ {Extensions for Memoize}
+\GetIdInfo $Id: memoize-ext-talk.dtx 12280 2026-12-20 01:34:15Z cfrees $ {Extensions for Memoize}
 \ProvidesExplFile{\ExplFileName}{\ExplFileDate}{v0.4.3 \ExplFileVersion}{\ExplFileDescription}
 \begin{document}
 \let\MakePrivateLetters\MyMakePrivateLetters
@@ -67,7 +67,7 @@
 %<*sty>
 %<@@=mmzx>
 %    \begin{macrocode}
-\GetIdInfo $Id: memoize-ext-talk.dtx 11978 2026-06-25 01:01:43Z cfrees $ {Extensions for Memoize for tagged ltx-talk}
+\GetIdInfo $Id: memoize-ext-talk.dtx 12280 2026-12-20 01:34:15Z cfrees $ {Extensions for Memoize for tagged ltx-talk}
 %<!debug>    \ProvidesExplPackage{\ExplFileName}{\ExplFileDate}
 %<!debug>     {v0.4.3 \ExplFileVersion}{\ExplFileDescription}
 %<debug>    \ProvidesExplPackage{\ExplFileName-debug}{\ExplFileDate}
@@ -228,6 +228,9 @@
         \fi
       },
       /utils/exec={
+        \toksapp\mmzSalt{
+          initial-pauses = \int_to_arabic:n {\g_@@_talk_pauses_int}
+        }
         \str_if_eq:eeF {peroverlay}
         {\@@_socket_assigned_plug:n {mmzx/talk/memoization/begin}}
         {
